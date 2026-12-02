@@ -1,0 +1,25 @@
+# Dependencias y compilados
+node_modules/
+dist/
+*.tsbuildinfo
+coverage/
+
+# Claves de firma: NUNCA subirlas al repositorio
+*.jks
+*.keystore
+*.jks.b64
+keystore.properties
+
+# Archivos de copia de seguridad exportados
+calistenia-backup-*.json
+
+# Entorno y editores
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.log
+npm-debug.log*
